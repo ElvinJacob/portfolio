@@ -1,0 +1,13 @@
+{
+  "name": "elvin-jacob-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio showcase of Elvin Jacob",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s . -l $PORT",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
