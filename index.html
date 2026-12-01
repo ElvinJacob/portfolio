@@ -852,6 +852,53 @@
           </div>
         </div>
 
+        <!-- PROJECT 5: KUMBASARAM (FIREBASE REAL-TIME & CAPACITOR ANDROID) -->
+        <div class="md:col-span-2 glass-card rounded-3xl p-8 border border-white/10 glass-card-hover tilt-card relative flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                Real-Time Firebase &amp; Mobile (Android + Web)
+              </span>
+              <span class="text-xs font-mono text-slate-400">2026</span>
+            </div>
+
+            <h3 class="text-2xl font-bold text-white mb-2">Kumbasaram: Bilingual Real-Time Community &amp; Habit-Tracking App</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6 max-w-4xl">
+              Cross-platform React 19, TypeScript, and Capacitor 7 Android application backed by <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>. Features real-time room-based squad leaderboards, live presence &amp; chatrooms, bilingual i18n (English / Malayalam), and automated versioned Android APK releases via GitHub Actions.
+            </p>
+
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-400 mb-6 font-sans">
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Real-Time NoSQL Sync:</strong> Live Firestore subcollections (<code class="font-mono text-slate-300">rooms/members/messages</code>) &amp; Firebase Auth.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Privacy-by-Design:</strong> Sensitive user checklists stay local in <code class="font-mono text-slate-300">localStorage</code> while social status syncs.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Automated Mobile CI/CD:</strong> GitHub Actions auto-builds versioned Capacitor Android APKs with an in-app updater.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">React 19</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">TypeScript</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Firebase Auth &amp; Firestore</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Capacitor 7 (Android)</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">GitHub Actions CI/CD</span>
+            </div>
+
+            <a href="https://github.com/ElvinJacob/Kumbasaram" target="_blank" class="inline-flex items-center gap-2 text-xs font-semibold text-amber-400 hover:text-amber-300 group flex-shrink-0">
+              <span>Inspect Source &amp; APK Releases</span>
+              <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -1306,7 +1353,8 @@
           responseLine.innerHTML = `1. <span class="text-emerald-400 font-bold">Zimbels Music School</span> - Real-time PWA attendance &amp; automated fee ledger<br>
           2. <span class="text-cyan-400 font-bold">Argus-Price</span> - Autonomous catalog &amp; pricing agent (<a href="https://github.com/ElvinJacob/argus-price" target="_blank" class="underline text-cyan-300">github.com/ElvinJacob/argus-price</a>)<br>
           3. <span class="text-emerald-400 font-bold">Gusto (IMS)</span> - XGBoost demand forecasting &amp; POS pipeline (<a href="https://github.com/ElvinJacob/IMS" target="_blank" class="underline text-emerald-300">github.com/ElvinJacob/IMS</a>)<br>
-          4. <span class="text-violet-400 font-bold">Gemini Chatbot</span> - Interactive conversational AI (<a href="https://github.com/ElvinJacob/LLama-Chatbot" target="_blank" class="underline text-violet-300">github.com/ElvinJacob/LLama-Chatbot</a>)`;
+          4. <span class="text-amber-400 font-bold">Kumbasaram</span> - Real-time Firebase &amp; Capacitor Android app (<a href="https://github.com/ElvinJacob/Kumbasaram" target="_blank" class="underline text-amber-300">github.com/ElvinJacob/Kumbasaram</a>)<br>
+          5. <span class="text-violet-400 font-bold">Gemini Chatbot</span> - Interactive conversational AI (<a href="https://github.com/ElvinJacob/LLama-Chatbot" target="_blank" class="underline text-violet-300">github.com/ElvinJacob/LLama-Chatbot</a>)`;
           break;
         case 'experience':
           responseLine.innerHTML = `• <span class="text-white font-bold">Nordic Hospitality Solutions</span> (2024-Present): Web Solutions & Digital Growth Engineer<br>
