@@ -899,6 +899,100 @@
           </div>
         </div>
 
+        <!-- PROJECT 6: DOCUPULSE AI (HYBRID RAG & SQLITE ANALYTICS) -->
+        <div class="glass-card rounded-3xl p-8 border border-white/10 glass-card-hover tilt-card relative flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-sky-500/10 text-sky-400 border border-sky-500/20">
+                Hybrid Search &amp; Grounded RAG
+              </span>
+              <span class="text-xs font-mono text-slate-400">2026</span>
+            </div>
+
+            <h3 class="text-2xl font-bold text-white mb-2">DocuPulse AI: Hybrid Retrieval &amp; Citation Workspace</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Lightweight document search and hybrid retrieval workspace built with <strong>FastAPI, SQLite, and React</strong>. Combines sparse BM25 keyword matching and TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF) with grounded source citations.
+            </p>
+
+            <ul class="space-y-2.5 text-xs text-slate-400 mb-6 font-sans">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Hybrid RRF Retrieval:</strong> Merges BM25 + TF-IDF cosine scores over overlapping chunks with zero hallucinated citations.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>SQLite Query Analytics:</strong> Tracks query latency and ranks top-cited documents using <code class="font-mono text-slate-300">DENSE_RANK()</code> window functions.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sky-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Responsive React UI:</strong> Debounced search bar with <code class="font-mono text-slate-300">AbortController</code> cancellation and Pytest-verified APIs.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap gap-2 mb-6 pt-4 border-t border-white/5">
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">FastAPI</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">React 18</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">SQLite</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">BM25 + RRF</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Pytest</span>
+            </div>
+
+            <a href="https://github.com/ElvinJacob/docupulse-ai" target="_blank" class="inline-flex items-center gap-2 text-xs font-semibold text-sky-400 hover:text-sky-300 group">
+              <span>Inspect Source on GitHub</span>
+              <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 7: CHURNRISK WORKBENCH (ML CHURN & REVENUE AT RISK) -->
+        <div class="glass-card rounded-3xl p-8 border border-white/10 glass-card-hover tilt-card relative flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-rose-500/10 text-rose-400 border border-rose-500/20">
+                Predictive ML &amp; Revenue Analytics
+              </span>
+              <span class="text-xs font-mono text-slate-400">2026</span>
+            </div>
+
+            <h3 class="text-2xl font-bold text-white mb-2">ChurnRisk Workbench: Churn &amp; Revenue-at-Risk Engine</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              End-to-end customer churn probability and annual revenue-at-risk prediction service built with <strong>Scikit-Learn, FastAPI, and React</strong>, featuring leakage-free preprocessing and per-customer explainability.
+            </p>
+
+            <ul class="space-y-2.5 text-xs text-slate-400 mb-6 font-sans">
+              <li class="flex items-start gap-2.5">
+                <span class="text-rose-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Leakage-Free Pipeline:</strong> <code class="font-mono text-slate-300">ColumnTransformer</code> + <code class="font-mono text-slate-300">StratifiedKFold</code> CV reporting both ROC-AUC and PR-AUC.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-rose-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Per-Customer Risk Drivers:</strong> Computes exact log-odds feature contributions for every scored account.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-rose-400 font-bold mt-0.5 flex-shrink-0">✓</span>
+                <span><strong>Interactive Risk Dashboard:</strong> Filter accounts by tier (High/Medium/Low) and score custom profiles live.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap gap-2 mb-6 pt-4 border-t border-white/5">
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Scikit-Learn</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">FastAPI</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">React</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Pandas &amp; NumPy</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-white/5 text-slate-300 border border-white/10">Pytest</span>
+            </div>
+
+            <span class="inline-flex items-center gap-2 text-xs font-semibold text-rose-400">
+              <span>Full-Stack ML Inference Service</span>
+              <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+            </span>
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -1351,10 +1445,12 @@
           break;
         case 'projects':
           responseLine.innerHTML = `1. <span class="text-emerald-400 font-bold">Zimbels Music School</span> - Real-time PWA attendance &amp; automated fee ledger<br>
-          2. <span class="text-cyan-400 font-bold">Argus-Price</span> - Autonomous catalog &amp; pricing agent (<a href="https://github.com/ElvinJacob/argus-price" target="_blank" class="underline text-cyan-300">github.com/ElvinJacob/argus-price</a>)<br>
-          3. <span class="text-emerald-400 font-bold">Gusto (IMS)</span> - XGBoost demand forecasting &amp; POS pipeline (<a href="https://github.com/ElvinJacob/IMS" target="_blank" class="underline text-emerald-300">github.com/ElvinJacob/IMS</a>)<br>
-          4. <span class="text-amber-400 font-bold">Kumbasaram</span> - Real-time Firebase &amp; Capacitor Android app (<a href="https://github.com/ElvinJacob/Kumbasaram" target="_blank" class="underline text-amber-300">github.com/ElvinJacob/Kumbasaram</a>)<br>
-          5. <span class="text-violet-400 font-bold">Gemini Chatbot</span> - Interactive conversational AI (<a href="https://github.com/ElvinJacob/LLama-Chatbot" target="_blank" class="underline text-violet-300">github.com/ElvinJacob/LLama-Chatbot</a>)`;
+          2. <span class="text-sky-400 font-bold">DocuPulse AI</span> - Hybrid BM25 + TF-IDF RRF search &amp; SQLite analytics (<a href="https://github.com/ElvinJacob/docupulse-ai" target="_blank" class="underline text-sky-300">github.com/ElvinJacob/docupulse-ai</a>)<br>
+          3. <span class="text-rose-400 font-bold">ChurnRisk Workbench</span> - Scikit-Learn churn probability &amp; log-odds risk engine<br>
+          4. <span class="text-cyan-400 font-bold">Argus-Price</span> - Autonomous catalog &amp; pricing agent (<a href="https://github.com/ElvinJacob/argus-price" target="_blank" class="underline text-cyan-300">github.com/ElvinJacob/argus-price</a>)<br>
+          5. <span class="text-emerald-400 font-bold">Gusto (IMS)</span> - XGBoost demand forecasting &amp; POS pipeline (<a href="https://github.com/ElvinJacob/IMS" target="_blank" class="underline text-emerald-300">github.com/ElvinJacob/IMS</a>)<br>
+          6. <span class="text-amber-400 font-bold">Kumbasaram</span> - Real-time Firebase &amp; Capacitor Android app (<a href="https://github.com/ElvinJacob/Kumbasaram" target="_blank" class="underline text-amber-300">github.com/ElvinJacob/Kumbasaram</a>)<br>
+          7. <span class="text-violet-400 font-bold">Gemini Chatbot</span> - Interactive conversational AI (<a href="https://github.com/ElvinJacob/LLama-Chatbot" target="_blank" class="underline text-violet-300">github.com/ElvinJacob/LLama-Chatbot</a>)`;
           break;
         case 'experience':
           responseLine.innerHTML = `• <span class="text-white font-bold">Nordic Hospitality Solutions</span> (2024-Present): Web Solutions & Digital Growth Engineer<br>
